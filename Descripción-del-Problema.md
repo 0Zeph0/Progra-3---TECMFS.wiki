@@ -4,7 +4,7 @@ La idea general del proyecto  es  realizar una aplicación   que sea capaz  de t
 
  El fin de este trabajo es hacer que el desarrollador  sea capaz de crear,  basandose en un modelo de bases de datos NOSQL,  un tipo de estructura  que se escargue de gestionar  los  archivos  que por parte del reproductor se puedan almacenar, editar, borrar ,  modificar su medatada y  posteriordad  se consulten  mediante el  reproductor del video. 
 
-Se  deberán implementar una varidad de  estructuras las cuales  sigan los patrones de almacenamiento de  un sistema RAID 5 tal y como se muestra en la siguiente  imagen: 
+Se  deberán implementar una varidad de  estructuras las cuales  sigan los patrones de almacenamiento de  un sistema RAID 5 tal y como se muestra en la siguiente  imagen: ![Recuperado de  ](https://github.com/0Zeph0/Progra-3---TECMFS/blob/Images/raidcinco)
 
 
 
