@@ -3,6 +3,7 @@
 **Instituto Tecnológico de Costa Rica,
 Ingeniería en Computadores**
 
+
 **Responsables:**
 
 
@@ -11,7 +12,8 @@ Ingeniería en Computadores**
 
 **Profesor a Cargo:**
  
-* Pedro Gutiérrez 
+* M.SI. Pedro Gutiérrez García
+
 
 
 
