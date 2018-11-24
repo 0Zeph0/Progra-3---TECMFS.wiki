@@ -33,6 +33,10 @@ se pueden hacer   consultas  y solicitudes  como:
 
 Tambien  a su vez  El node controller    cumple un rol de gestionar  la distribución del data en los  discos, esto  porque que es el encargado de enviar a los discos, Se crea un  XOR, que es el  encargado de calcular los bits de paridad de  los bloques que se  se van a crear en los discos.
 
+**Document**
+
+Esta clase es un registro NoSql, cada vez que un video es subido, se crea una instancia de esta clase con la informacion basica de los videos(MetaDATA) y es enviada a a los discos donde se almacenara dentro de los bloques extrayendo los datos y escribiendolos en los .txt de los bloques dentro de cada disco, esta clase será una dependencia del controllerNode, ya que accedera a estos datos apra realizar una busqqueda a una coleccion de documentos, comprabando si el video existe o no mediante getters de informacion del video, como el nombre, fecha o longitud de video.
+
 
 
 
