@@ -14,7 +14,9 @@ Los discos son un conjunto de bloques de igual tamaño y numero de bloques por d
 
 
 **Controller Node**
-Para Poder  estar llevando  y trayendo instrucciones  se necesita una herramienta   que esté escuchando  las solicitudes  para enviar a traerlas a Los discos RAID5.
+
+
+Para poder  estar llevando  y trayendo instrucciones  se necesita una herramienta   que esté escuchando  las solicitudes  para enviar a traerlas a Los discos RAID5.
  
  Se crea un  creo un seridor,  que escucha  solicitudes de la palicación de prueba Odissey Media Player  mediante  comunicacíon JSON, donde  por la herramienta  de JSON for Modern C++,  se creó una  interfaz de comunicación  en donde 
 se pueden hacer   consultas  y solicitudes  como:
@@ -22,10 +24,16 @@ se pueden hacer   consultas  y solicitudes  como:
 
 * Eliminar Video: Solicitud de entrada que activa la comunicación del server  con los discos para que libere el espacio que  está ocupando  el video.
 
-* Agregar metadata y/o update : Al servidor  le llega una cadena de JSON  con  modificaciones para realizar a un video  que se va a invocar porparte del server mediante la metadata ya existente  y a la que se le va a hacer update pasterior.
+* Agregar metadata y/o update : Al servidor  le llega una cadena de JSON  con  modificaciones para realizar a un video  que se va a invocar por  parte del server mediante la metadata ya existente  y a la que se le va a hacer update pasterior.
 
-* Buscar un video por metadata: Con el metadata que le llega al servidor
-* Reproducir un video por streaming.
+* Buscar un video por metadata: Con el metadata que le llega al servidor este  conecta con el nodeDisk, en  donde va a comparar  si  entre el metadata que se ha almacenado se encuentra el que llego desde la aplicación  hacia el Crontroller Node
+
+*  Reproducir un video por streaming: Se obtiene el video  que se desea reproducir y se proyecta en la app.
+
+
+Tambien  a su vez  El node controller    cumple un rol de gestionar  la distribución del data en los  discos, esto  porque que es el encargado de enviar a los discos, Se crea un  XOR, que es el  encargado de calcular los bits de paridad de  los bloques que se  se van a crear en los discos.
+
+
 
 
 
