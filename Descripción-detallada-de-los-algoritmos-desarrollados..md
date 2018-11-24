@@ -37,6 +37,10 @@ Tambien  a su vez  El node controller    cumple un rol de gestionar  la distribu
 
 Esta clase es un registro NoSql, cada vez que un video es subido, se crea una instancia de esta clase con la informacion basica de los videos(MetaDATA) y es enviada a a los discos donde se almacenara dentro de los bloques extrayendo los datos y escribiendolos en los .txt de los bloques dentro de cada disco, esta clase será una dependencia del controllerNode, ya que accedera a estos datos apra realizar una busqqueda a una coleccion de documentos, comprabando si el video existe o no mediante getters de informacion del video, como el nombre, fecha o longitud de video.
 
+**Collection**
+
+En esta clase se almacenaran los documentos mediante un arreglo y tendra un metodo que se encargara de realizar la busqueda por metaData dentro del arreay para asi determinar si el archivo existe y de ser asi el video tambien y se podra acceder a el para abrirlo.
+
 
 
 
