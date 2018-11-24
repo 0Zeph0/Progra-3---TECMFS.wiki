@@ -7,6 +7,8 @@ La idea general del proyecto  es  realizar una aplicación   que sea capaz  de t
 Se  deberán implementar una varidad de  estructuras las cuales  sigan los patrones de almacenamiento de  un sistema RAID 5 tal y como se muestra en la siguiente  imagen: 
 ![](https://github.com/0Zeph0/Progra-3---TECMFS/blob/Images/raidcinco.png)
 
+Dicha logica  se deberá acceder para ser consultada mediante una App que se le va a instalar a cada disco, esta app será el TECMFS-Disk,esta será la responsable de  que  se haga una correcta distribución  de memoria, por bloques  y sectores.
+
 
 
 
